@@ -2,6 +2,10 @@
 
 从 Books to Scrape 首页采集图书，比较不同星级的价格分布，导出筛选后的书单。
 
+**[下载 Windows 免安装包（16.3 MB）](https://github.com/darkAuska/book-price-analyzer/releases/download/v1.0.0/BookPrice-Windows-x64.zip)**
+
+请下载上面的完整包。GitHub 自动生成的 Source code 压缩包没有附带 Python 运行环境。
+
 ## Windows 10 / 11 x64
 
 1. 下载 **BookPrice-Windows-x64.zip**，右键选择“全部解压”。
